@@ -1,0 +1,28 @@
+{
+  "allowlist": {
+    "subsea_tags": [
+      "18FT1506",
+      "18FT0506"
+    ],
+    "topside_tags": [
+      "13FT0167",
+      "13FT0217",
+      "13FT0267",
+      "13FT0317",
+      "13FT0367",
+      "13FT0417"
+    ]
+  },
+  "prefix_map": {
+    "B03": "Topside MPFM",
+    "B08": "Topside MPFM",
+    "B13": "Topside MPFM",
+    "B05": "Subsea MPFM",
+    "B10": "Subsea MPFM",
+    "B15": "Subsea MPFM"
+  },
+  "tolerance": {
+    "recon_abs_t": 0.01,
+    "recon_abs_sm3": 1.0
+  }
+}
